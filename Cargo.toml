@@ -2,6 +2,9 @@
 name = "lalib-rs"
 version = "0.1.0"
 edition = "2024"
+description = "Lightweight backend-agnostic linear algebra abstractions for Rust."
+license = "MIT"
+authors = ["Kohei KONISHI <konishi@icloud.com>"]
 
 [dependencies]
 nalgebra = "0.34.1"
